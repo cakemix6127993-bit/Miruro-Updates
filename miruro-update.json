@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.8-updater.apk",
-  "sha256": "9d0246ec65420bbe3fc3d8ce88e02bdf7820932a2f8a64eca83fe9a8feb8caf0",
-  "notes": "Press and hold fullscreen video for 2x playback; release to return to normal speed. Fullscreen supports pinch zoom to fill, fit view, ambient edge lighting, and a Settings shortcut. Security hardening remains enabled."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.9-updater.apk",
+  "sha256": "B1EA0F98F5CD7D485FBA79E83984F5E8DF2F1E5EE19EB4A09D0C16823C44DD00",
+  "notes": "Fullscreen updates: adjustable ambient side lighting, fit and zoom viewing, plus a Settings shortcut. Includes security hardening and navigation improvements."
 }
