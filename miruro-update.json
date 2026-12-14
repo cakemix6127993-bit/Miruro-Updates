@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.7-updater.apk",
-  "sha256": "d18c91ca4f324223af4035a8896318c203a877a3976202310c92b1ad3f1c4188",
-  "notes": "Pinch-to-zoom fullscreen video and clean icon navigation with Back, Home, and Reload."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.8-updater.apk",
+  "sha256": "9d0246ec65420bbe3fc3d8ce88e02bdf7820932a2f8a64eca83fe9a8feb8caf0",
+  "notes": "Press and hold fullscreen video for 2x playback; release to return to normal speed. Fullscreen supports pinch zoom to fill, fit view, ambient edge lighting, and a Settings shortcut. Security hardening remains enabled."
 }
