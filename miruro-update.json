@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
+  "versionCode": 18,
   "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.9-updater.apk",
-  "sha256": "D4705C7E1FBF4A0ACBF61C1302D822AF8F944C9D101F7F5820F73825605C5C6F",
-  "notes": "Ambient glow spreads farther with richer color and softer bloom; frame blending is faster so lighting responds more closely to the video. Displayed version remains 1.9."
+  "sha256": "AB91D879D0E389BE7EBAFA334EB9EAF2E0D61DB0D86AA28D6C3C85C2BC54FB80",
+  "notes": "Maintenance update: moved ambient lighting settings to the top-left and improved landscape inline video sizing. Displayed version remains 1.9."
 }
