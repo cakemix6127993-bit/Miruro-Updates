@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
+  "versionCode": 14,
   "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.9-updater.apk",
-  "sha256": "2EA3B59802C22019162DF29A080DBE458142F66D0EDD87A45D90040E47BF8630",
-  "notes": "Ambient lighting stability and spread improvements, plus mobile player refinements. Small fixes keep the displayed version at 1.9."
+  "sha256": "0DEA4CEB28BFC083F9CD8B4CBBA2858E56521B69763D9B99C001935E69DB0027",
+  "notes": "Ambient lighting now samples the fullscreen image directly when the player surface is unavailable. Small fixes keep the displayed version at 1.9."
 }
