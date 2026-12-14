@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
+  "versionCode": 12,
   "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.9-updater.apk",
-  "sha256": "E157A3EAFEFBFE6111D72B42DE9500084A1103CEFC6E153279737E11A36CBB00",
-  "notes": "Ambient side lighting improvements and mobile player refinements. Small fixes keep the displayed version at 1.9."
+  "sha256": "2EA3B59802C22019162DF29A080DBE458142F66D0EDD87A45D90040E47BF8630",
+  "notes": "Ambient lighting stability and spread improvements, plus mobile player refinements. Small fixes keep the displayed version at 1.9."
 }
