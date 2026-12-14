@@ -1,0 +1,7 @@
+{
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.6-updater.apk",
+  "sha256": "238c55820edc3d576cf73e60e604663b102fab03635e2271fb1aaa76473a1477",
+  "notes": "Manual update button, hosted update feed, and Android install confirmation."
+}
