@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
+  "versionCode": 17,
   "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.9-updater.apk",
-  "sha256": "6E99AB8DE9A90CE2BD825FC2D5FA3DE6ABBBDA83DBC35915170E36A1B49CEF19",
-  "notes": "Ambient lighting samples only the centered video image to prevent glow feedback and rapid flicker. Side bars remain adjustable with intensity, spread, and softness. Displayed version remains 1.9."
+  "sha256": "D4705C7E1FBF4A0ACBF61C1302D822AF8F944C9D101F7F5820F73825605C5C6F",
+  "notes": "Ambient glow spreads farther with richer color and softer bloom; frame blending is faster so lighting responds more closely to the video. Displayed version remains 1.9."
 }
