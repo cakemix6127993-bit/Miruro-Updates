@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
+  "versionCode": 16,
   "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.9-updater.apk",
-  "sha256": "1F71DEA7A35B1C7DA542619194BC223559CE6BCADBD071F593423E3C6326D02B",
-  "notes": "Ambient layer now draws above the player, clipped to the side bars; intensity and spread adjustments are visible. Small fixes keep the displayed version at 1.9."
+  "sha256": "6E99AB8DE9A90CE2BD825FC2D5FA3DE6ABBBDA83DBC35915170E36A1B49CEF19",
+  "notes": "Ambient lighting samples only the centered video image to prevent glow feedback and rapid flicker. Side bars remain adjustable with intensity, spread, and softness. Displayed version remains 1.9."
 }
