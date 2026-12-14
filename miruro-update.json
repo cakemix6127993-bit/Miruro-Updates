@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
+  "versionCode": 11,
   "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.9-updater.apk",
-  "sha256": "B1EA0F98F5CD7D485FBA79E83984F5E8DF2F1E5EE19EB4A09D0C16823C44DD00",
-  "notes": "Fullscreen updates: adjustable ambient side lighting, fit and zoom viewing, plus a Settings shortcut. Includes security hardening and navigation improvements."
+  "sha256": "E157A3EAFEFBFE6111D72B42DE9500084A1103CEFC6E153279737E11A36CBB00",
+  "notes": "Ambient side lighting improvements and mobile player refinements. Small fixes keep the displayed version at 1.9."
 }
