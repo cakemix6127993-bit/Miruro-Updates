@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
+  "versionCode": 19,
   "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.9-updater.apk",
-  "sha256": "AB91D879D0E389BE7EBAFA334EB9EAF2E0D61DB0D86AA28D6C3C85C2BC54FB80",
-  "notes": "Maintenance update: moved ambient lighting settings to the top-left and improved landscape inline video sizing. Displayed version remains 1.9."
+  "sha256": "0A5F8FE964F5D54ABBD4870D214810EB51F8693304AA7DD47899D009321E5CB8",
+  "notes": "Security maintenance update: verifies the complete app signer set using Android signingInfo, removes the end-user update-feed override, and retains displayed version 1.9."
 }
