@@ -2,6 +2,6 @@
   "versionCode": 21,
   "versionName": "1.10",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.10-tablet.apk",
-  "sha256": "74c8d639c8dfcc4b4d1a6da5f8d55b844fc32e4bb2d8e617d556efde88e8f874",
+  "sha256": "0a33e3fe259ed20be6441856f72b1180c1b1445d45e243f747e44a077a3b3f81",
   "notes": "Adaptive layout for Samsung Galaxy Tab sized screens in portrait and landscape. After updating, Miruro reloads your last page in a fresh WebView. Replaces the broken startup sticker and adds five new loading stickers."
 }
