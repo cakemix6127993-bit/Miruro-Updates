@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.9",
-  "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.9-updater.apk",
-  "sha256": "82df8eb808cfbeb4159e70b4804901ca4f3c32acdda842fb8e62b3c11a8ba6dd",
-  "notes": "Touch improvements for horizontal carousels, episode and schedule panels, and video controls. Includes landscape player sizing, ambient lighting controls, startup sticker loading, and offline/error recovery."
+  "versionCode": 21,
+  "versionName": "1.10",
+  "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.10-tablet.apk",
+  "sha256": "74c8d639c8dfcc4b4d1a6da5f8d55b844fc32e4bb2d8e617d556efde88e8f874",
+  "notes": "Adaptive layout for Samsung Galaxy Tab sized screens in portrait and landscape. After updating, Miruro reloads your last page in a fresh WebView. Replaces the broken startup sticker and adds five new loading stickers."
 }
