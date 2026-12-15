@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
+  "versionCode": 20,
   "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.9-updater.apk",
-  "sha256": "0A5F8FE964F5D54ABBD4870D214810EB51F8693304AA7DD47899D009321E5CB8",
-  "notes": "Security maintenance update: verifies the complete app signer set using Android signingInfo, removes the end-user update-feed override, and retains displayed version 1.9."
+  "sha256": "82df8eb808cfbeb4159e70b4804901ca4f3c32acdda842fb8e62b3c11a8ba6dd",
+  "notes": "Touch improvements for horizontal carousels, episode and schedule panels, and video controls. Includes landscape player sizing, ambient lighting controls, startup sticker loading, and offline/error recovery."
 }
