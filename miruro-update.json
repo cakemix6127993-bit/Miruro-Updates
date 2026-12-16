@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.10.2",
+  "versionCode": 25,
+  "versionName": "1.10.4",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.10-tablet.apk",
-  "sha256": "9405c9cb511ea142fffd9bbf9e51006346fce8c4c19dbbbada77a54150aa91c8",
-  "notes": "Adds support for user-initiated secure download pop-ups, corrects the Downloads empty-state wording, and reduces repeated page scans and ambient video sampling."
+  "sha256": "dadd108c1fdc9850cf13fc8e8dc4de7355692f13fa1228ee781c2dc1e34a50de",
+  "notes": "Adds live update download progress and episode download progress in the Downloads page."
 }
