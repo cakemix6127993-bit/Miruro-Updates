@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.10.2",
+  "versionCode": 24,
+  "versionName": "1.10.3",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.10-tablet.apk",
-  "sha256": "9405c9cb511ea142fffd9bbf9e51006346fce8c4c19dbbbada77a54150aa91c8",
-  "notes": "Adds support for user-initiated secure download pop-ups, corrects the Downloads empty-state wording, and reduces repeated page scans and ambient video sampling."
+  "sha256": "f7df3e4c17f1c147eb1d4911bf9235597f91a466713ec08770c04bea3934765e",
+  "notes": "Blocks known advertising hosts in the download pop-up while preserving secure download links."
 }
