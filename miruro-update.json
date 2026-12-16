@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.10.1",
+  "versionCode": 23,
+  "versionName": "1.10.2",
   "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.10-tablet.apk",
-  "sha256": "7967b5dc8552fd6c9d3747c1c90a577d02ae39a74e64f5f1ee64c170bff3159a",
-  "notes": "Fixes repeated update download attempts and improves timeout handling. This release uses the permanent Miruro signing key; existing installs must be uninstalled once before installing it. Future updates will use this same key."
+  "sha256": "9405c9cb511ea142fffd9bbf9e51006346fce8c4c19dbbbada77a54150aa91c8",
+  "notes": "Adds support for user-initiated secure download pop-ups, corrects the Downloads empty-state wording, and reduces repeated page scans and ambient video sampling."
 }
