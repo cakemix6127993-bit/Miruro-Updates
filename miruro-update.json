@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.10.5",
-  "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.10-tablet.apk",
-  "sha256": "d05d2510398646658a88cfcb21063ed63c222813dd6e0271a3ae53c4da39d181",
-  "notes": "Blocks the onmobilepay.com redirect from download pop-ups."
+  "versionCode": 50,
+  "versionName": "1.10.6",
+  "apkUrl": "https://raw.githubusercontent.com/cakemix6127993-bit/Miruro-Updates/main/Miruro-1.10.6.apk",
+  "sha256": "4cf0c668990fe8562a486caf7924adef8e06a4c613f27596e8302b756ec9e788",
+  "notes": "Reworked Downloads with show artwork and episode cards, custom artwork, pull-to-refresh, and improved Home navigation. Updated splash and empty Downloads stickers."
 }
